@@ -46,6 +46,7 @@ graph LR
 - **Domain:** Supply Chain Management (SCM), OR/Optimization, Logistics DX, B2B System Planning & Consulting
 - **Tech & AI:** Vibe coding with AI agents (Claude, Codex, Gemini, etc.), Enterprise LLM Application, BI/Web App Development
 - **Personal Projects:** Supply chain simulations/games, 3D animations, etc.
+  - **SCM Ontology** (a canonical semantic model for SCM — aligning meaning across companies and systems without forcing anyone to give up their own words or IDs) [repo](https://github.com/miumigy/scm-ontology)
   - **Simple Suppy Chain Simulator** (with animation) [repo](https://github.com/miumigy/scsim) / [Pages](https://miumigy.github.io/scsim/)
   - **Simple Green Field Analysis** (by Japan Prefecture) [repo](https://github.com/miumigy/gfajpf) / [Pages](https://miumigy.github.io/gfajpf/)
   - **Simple Transportation Route & CO₂e Calculator** [repo](https://github.com/miumigy/rtco2) / [Pages](https://miumigy.github.io/rtco2/)
